@@ -1,3 +1,4 @@
+```yaml
 permissions:
   qc.admin:
     description: Gives access to all admin commands
